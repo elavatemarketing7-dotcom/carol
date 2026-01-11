@@ -1,0 +1,8 @@
+{
+  "name": "Dra. Carol da Rosa - Harmonização & Rejuvenescimento",
+  "description": "Landing page premium focada em conversão para WhatsApp, com quiz interativo e visual sofisticado centrado na autoridade da expert.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
