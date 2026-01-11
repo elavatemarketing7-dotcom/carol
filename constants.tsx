@@ -26,7 +26,7 @@ export const QUIZ_QUESTIONS: Question[] = [
   {
     id: 2,
     text: "Você já realizou algum procedimento estético anteriormente?",
-    options: ["Sim, e amei os resultados", "Sim, mas não foi o que esperava", "Nunca realizei"]
+    options: ["Sim, e amei os resultados", "Sim, mas não foi o que esperava", "Nunca realizar o"]
   },
   {
     id: 3,
@@ -104,7 +104,7 @@ export const GALLERY_DATA: GalleryItem[] = [
   { id: 'c1', url: "https://i.imgur.com/JOMsMc7.png", category: "Depoimentos" },
   { id: 'c2', url: "https://i.imgur.com/EgMwppZ.png", category: "Depoimentos" },
   { id: 'c3', url: "https://i.imgur.com/vz5o6eM.png", category: "Depoimentos" },
-  { id: 'c4', url: "https://i.imgur.com/Y4zvViV.png", category: "Depoimentos" },
+  { id: 'c4', url: "https://i.imgur.com/EgMwppZ.png", category: "Depoimentos" },
   { id: 'c5', url: "https://i.imgur.com/6qCC2Nr.png", category: "Depoimentos" },
   { id: 'c6', url: "https://i.imgur.com/k1kNuUH.png", category: "Depoimentos" },
 ];
